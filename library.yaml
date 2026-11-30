@@ -3,7 +3,7 @@ id: 7a09b47a-08b8-4719-9e7b-e7d2c02c4be5
 name: library
 min_factory_version: null
 seed:
-  agent/builder: sha256:2c48b2cf037957811460c3bfe8a27079b5debd7648e669051c3b5bb9c7e78b03
+  agent/builder: sha256:5bf7deead07522084a1aff574355233811f65803bb61afeb99be7db9b109b1bc
   agent/documenter: sha256:f25f39fae7cfa3cc1852d37b1f13a2a71c94afa0052e12c93e04da68bec8adb0
   agent/planner: sha256:f79b36b6ec42160cbac24238ba8dba1be6dbdaf1b8daf605105247f30809360c
   agent/reviewer: sha256:33c775fae9612c00baca2a1190fa6576fb8e40b1fef529a8410eeadf0f875e8d
