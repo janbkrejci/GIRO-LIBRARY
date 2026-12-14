@@ -9,12 +9,12 @@ description: >-
   multi-repository operations.
 ---
 
-# GIRO skill: driving the `giro` CLI (aifactory 1.0.48)
+# GIRO skill: driving the `giro` CLI (aifactory 1.0.49)
 
 This guide is generated from the installed code by `giro --skill`.
 Save its Markdown output as an agent's `SKILL.md`; `giro --skill --json`
 returns the same guide inside the JSON envelope. Compare `giro --version`
-with aifactory 1.0.48: whenever the version changes, regenerate this skill
+with aifactory 1.0.49: whenever the version changes, regenerate this skill
 with `giro --skill` and replace the saved copy.
 
 Goal in. Release out.
@@ -1001,6 +1001,8 @@ serve the local dashboard (127.0.0.1 unless --host) and open it
 | `base_behind` | 2 | the remote base has commits the local base lacks (run giro config pull) |
 | `base_diverged` | 2 | the local base and the remote base have diverged; nothing changed |
 | `base_moved` | 2 | base moved on the remote during the operation |
+| `base_mutation_pending` | 2 | a base update is in progress; wait for it to finish, then retry |
+| `base_recovery_required` | 2 | an interrupted base update needs recovery; retry the base operation and repair the ref, index, checkout or base-move journal if requested before starting runs |
 | `branch_checked_out` | 2 | the branch is checked out in another worktree |
 | `bundle_invalid` | 2 | upgrade: the bundle is missing, not a zip or lacks a file |
 | `busy` | 2 | dashboard API: another apply or base pull runs in this repository, or another global library write is running, or the screen already has a subscriber (HTTP 409) |
